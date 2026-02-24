@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메인_이삭토스트</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $(".gnb").mouseenter(function(){
+                $(".gnb>li .sub").stop().slideDown();
+                $(".top-menu").addClass("on");
+            });
+            $(".gnb").mouseleave(function(){
+                $(".gnb>li .sub").stop().slideUp();
+                $(".top-menu").removeClass("on");
+            });
+        });
+    </script>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/1a864789f1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <div class="top-menu">
+            <h1 class="logo"><img src="images/logo.png" alt="logo"></h1>
+            <nav>
+                <ul class="gnb">
+                    <li><a href="#">브랜드</a>
+                        <ul class="sub">
+                            <li><a href="#">이삭토스트</a></li>
+                            <li><a href="#">CEO 인사말</a></li>
+                            <li><a href="#">연혁</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">메뉴</a></li>
+                    <li><a href="#">사회공헌</a></li>
+                    <li><a href="#">커뮤니티</a>
+                        <ul class="sub">
+                            <li><a href="#">공지사항</a></li>
+                            <li><a href="#">이벤트.뉴스</a></li>
+                            <li><a href="#">든든 딜리버리</a></li>
+                            <li><a href="#">기부 캠페인</a></li>
+                            <li><a href="#">고객 리뷰</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">고객게시판</a>
+                        <ul class="sub">
+                            <li><a href="#">매장 칭찬하기</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">고객 문의</a></li>
+                            <li><a href="#">제휴/제안</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">가맹안내</a>
+                        <ul class="sub">
+                            <li><a href="#">가맹 상담 신청</a></li>
+                            <li><a href="#">비용 및 절차</a></li>
+                            <li><a href="#">교육프로그램</a></li>
+                            <li><a href="#">인테리어</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <ul class="fixed-menu">
+            <li>
+                <a href="#">
+                    <div class="btn-wrap">
+                        <img src="images/top_icon.png" alt="top">
+                        <img src="images/top_icon_on.png" alt="topon">
+                    </div>
+                    <p>TOP</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <div class="btn-wrap">
+                        <img src="images/instagram_icon.png" alt="인스타그램">
+                        <img src="images/instagram_icon_on.png" alt="인스타그램on">
+                    </div>
+                    <P>인스타그램</P>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <div class="btn-wrap">
+                        <img src="images/inquiry_icon.png" alt="문의">
+                        <img src="images/inquiry_icon_on.png" alt="문의on">
+                    </div>
+                    <P>고객문의</P>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <div class="btn-wrap">
+                        <img src="images/proposal_icon.png" alt="제휴">
+                        <img src="images/proposal_icon_on.png" alt="제휴on">
+                    </div>
+                    <P>제휴/제안</P>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <div class="btn-wrap">
+                        <img src="images/consultation_icon.png" alt="상담">
+                        <img src="images/consultation_icon_on.png" alt="상담on">
+                    </div>
+                    <P>
+                        가맹상담<br>
+                        1833-9299
+                    </P>
+                </a>
+            </li>
+        </ul>
+    </header>
+    <section>
+        <div class="main-banner">
+            <h3><img src="images/S2506160256085_2.jpg" alt="egg"></h3>
+        </div>
+        <div class="brand-story">
+            <h3><img src="images/brand_2307050208522.png" alt="enjoy"></h3>
+            <h3 class="m-mit">이삭토스트와 함께한 달콤한 기억이 있나요?</h3>
+                <p class="s-tit">
+                한 손에 담긴 든든한 한 끼, 한 입에 퍼지는 미소<br>
+                오늘도 한 손에 담긴 따듯한 토스트로 마음을 전하고 나누며 고객님을 맞이할 준비를 합니다.<br>
+                어김없이 따듯한 토스트가 기다리는 곳, 이삭토스트 입니다.<br>
+                </p>
+                <p class="brand-btn">브랜드 스토리 <i class="fa-solid fa-arrow-right"></i></p>
+        </div>
+        <div class="toast-menu">
+            <h3><img src="images/icon_.png" alt="이삭토스트_파비콘"></h3>
+            <h1 class="menu-tit">Isaac Toast Menu</h1>
+            <ul class="menu-tab">
+                <li class="on">토스트</li>
+                <li>세트메뉴</li>
+                <li>사이드</li>
+                <li>음료</li>
+            </ul>
+            <div class="menu-display">
+                <div class="arrow-left"><i class="fa-solid fa-angle-left fa-3x"></i></div>
+                <ul class="m-explain">
+                    <li>
+                        <img src="images/hamcheeze_1.png" alt="메뉴1">
+                        <div class="menu-name">
+                            <p>프렌치 햄치즈</p>
+                            <p>French Ham Cheese</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/bulgalbi_1.png" alt="메뉴2">
+                        <div class="menu-name">
+                            <p>그릴드 불갈비</p>
+                            <p>Grilled Bulgalbi</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/potato_1.png" alt="메뉴3">
+                        <div class="menu-name">
+                            <p>베이컨 포테이토 피자</p>
+                            <p>Bacon Potato Pizza</p>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="images/soi_1.png" alt="메뉴4">
+                        <div class="menu-name">
+                            <p>소이 크런치 치킨</p>
+                            <p>Soy Crunch Chicken</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="arrow-right"><i class="fa-solid fa-angle-right fa-3x"></i></div>
+            </div>
+            <div class="m-btn">더보기 <i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+        <div class="news">
+            <h1 class="news-tit">Isaac Toast News</h1>
+            <ul class="news-tab">
+                <li class="off">전체</li>
+                <li>공지사항</li>
+                <li>이벤트</li>
+            </ul>
+            <div class="news-didsplay">
+                <!-- <div class="arrow-left"><i class="fa-solid fa-angle-left fa-3x"></i></div> -->
+                <ul class="news-explain">
+                    <li>
+                        <div class="box1">
+                            <img src="images/event_banner1.jpg" alt="event1">
+                        </div>
+                        <div class="headline">
+                            <p>내가 가장 좋아하는 빵은?</p>
+                            <p>2025-11-03</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="box1">
+                            <img src="images/event_banner2.jpg" alt="event2">
+                        </div>
+                        <div class="headline">
+                            <p>프렌치 브리오슈 무료 업그레이드 이벤트</p>
+                            <p>2025-11-03</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="box1">
+                            <img src="images/event_banner3.jpg" alt="event3">
+                        </div>
+                        <div class="headline">
+                            <p>2025 이삭토스트 매장 칭찬하기</p>
+                            <p>2025-11-03</p>
+                        </div>
+                    </li>
+                </ul>
+                <!-- <div class="arrow-right"><i class="fa-solid fa-angle-right fa-3x"></i></div> -->
+            </div>
+        </div>
+        <div class="franchise">
+            <div class="red-circle">
+                <div class="circle-txt">
+                    <h1 class="with-tit">with<br>Isaac Toast</h1>
+                    <p class="with-sub">
+                        이삭토스트와 달콤한 동행을 함께할<br>
+                        가맹점주님을 모집합니다.
+                    </p>
+                    <div class="f-btn">
+                        가맹 문의하기 
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="foot-wrap">
+            <ul class="foot-menu">
+                <li>개인정보처리방침</li>
+                <li>이용약관</li>
+                <li>이메일무단수집거부</li>
+            </ul>
+            <div class="foot-info">
+                <h1 class="f-logo"><img src="images/foot_logo.png" alt="f-logo"></h1>
+                <ul class="company-info">
+                    <li><b>(주)이삭&nbsp;&nbsp;&nbsp;&nbsp;사업자등록번호 : 305-81-70958대표 : 김하경</b></li>
+                    <li><strong>가맹문의</strong><b>1833-9299</b></li>
+                    <li><strong>서울사업본부</strong>서울특별시 송파구 중대로 97 효원빌딩 6층 13층 02-6959-1086</li>
+                    <li><strong>대전사무실</strong>대전광역시 중구 산서로 53번길 11 042-274-3060</li>
+                    <li><strong>대구사무실</strong>대구광역시 수성구 동대구로 376 범어숲화성파크드림S 상가 225호 053-746-3060<li>
+                    <li class="copyright">COPYRIGHT © ISAAC. ALL RIGHTS RESERVED.<span> Designed by Three</span></li>
+                </ul>
+                <ul class="sns">
+                    <li><a href="#"><img src="images/facebook_sns.png" alt="facebook"></a></li>
+                    <li><a href="#"><img src="images/instagram_sns.png" alt="instagram"></a></li>
+                    <li><a href="#"><img src="images/blog_sns.png" alt="blog"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
